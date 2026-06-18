@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AquaPura entrega galões de 20L de água purificada em casa e escritório em Maputo. Serviço pontual, água certificada, 5.000+ clientes activos." />
+  <meta name="theme-color" content="#1e3a8a" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AquaPura — Água Pura na Sua Porta" />
+  <meta property="og:description" content="Entrega de galões de água purificada em Maputo. Pontual, certificada, acessível." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_MZ" />
+
+  <title>AquaPura — Água Pura na Sua Porta</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- Styles (load order matters) -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       SKIP LINK — accessibility
+       ============================================================ -->
+  <a href="#main-content" class="sr-only" style="position:fixed;top:var(--space-4);left:var(--space-4);z-index:9999;padding:var(--space-3) var(--space-6);background:var(--color-brand-600);color:#fff;border-radius:var(--radius-md);font-weight:600;text-decoration:none;">
+    Saltar para conteúdo
+  </a>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header role="banner">
+    <nav class="nav nav--transparent" id="navbar" aria-label="Navegação principal">
+      <div class="container nav__inner">
+
+        <!-- Logo -->
+        <a href="#" class="nav__logo" aria-label="AquaPura – Início">
+          <div class="nav__logo-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 2C12 2 5 9.5 5 14a7 7 0 0014 0C19 9.5 12 2 12 2z" fill="white" opacity="0.95"/>
+              <path d="M9 15.5C9 17.4 10.3 19 12 19" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="nav__logo-text">Aqua<span>Pura</span></span>
+        </a>
+
+        <!-- Desktop links -->
+        <ul class="nav__links" role="list">
+          <li><a href="#servicos"     class="nav__link">Serviços</a></li>
+          <li><a href="#como-funciona" class="nav__link">Como Funciona</a></li>
+          <li><a href="#planos"       class="nav__link">Planos</a></li>
+          <li><a href="#sobre"        class="nav__link">Sobre Nós</a></li>
+          <li><a href="#contacto"     class="nav__link">Contacto</a></li>
+        </ul>
+
+        <!-- Desktop CTA -->
+        <div class="nav__actions">
+          <a href="tel:+25884XXXXXXX" class="nav__phone" aria-label="Ligar para AquaPura">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.17 1.21 2 2 0 012.18 0h3a2 2 0 012 1.72 19.79 19.79 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45 19.79 19.79 0 002.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+            +258 84 000 0000
+          </a>
+          <a href="#contacto" class="btn btn--white btn--sm">Encomendar</a>
+        </div>
+
+        <!-- Mobile hamburger -->
+        <button
+          class="nav__hamburger"
+          id="menu-toggle"
+          aria-controls="nav-drawer"
+          aria-expanded="false"
+          aria-label="Abrir menu"
+        >
+          <span class="nav__bar"></span>
+          <span class="nav__bar"></span>
+          <span class="nav__bar"></span>
+        </button>
+      </div>
+
+      <!-- Mobile drawer -->
+      <nav
+        class="nav__drawer"
+        id="nav-drawer"
+        aria-label="Menu móvel"
+        aria-hidden="true"
+      >
+        <a href="#servicos"      class="nav__drawer-link" tabindex="-1">Serviços</a>
+        <a href="#como-funciona"  class="nav__drawer-link" tabindex="-1">Como Funciona</a>
+        <a href="#planos"        class="nav__drawer-link" tabindex="-1">Planos</a>
+        <a href="#sobre"         class="nav__drawer-link" tabindex="-1">Sobre Nós</a>
+        <a href="#contacto"      class="nav__drawer-link" tabindex="-1">Contacto</a>
+        <div class="nav__drawer-cta">
+          <a href="#contacto" class="btn btn--primary" style="width:100%;justify-content:center;" tabindex="-1">
+            Encomendar Agora
+          </a>
+        </div>
+      </nav>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__noise" aria-hidden="true"></div>
+      <div class="hero__orbs" aria-hidden="true">
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+        <div class="hero__orb hero__orb--3"></div>
+      </div>
+
+      <div class="container hero__inner section--lg">
+        <div class="hero__grid">
+
+          <!-- Content -->
+          <div class="hero__content">
+            <div class="badge badge--glass">
+              <span class="badge__dot" aria-hidden="true"></span>
+              Entrega em 24h em Maputo
+            </div>
+
+            <h1 id="hero-heading" class="hero__heading">
+              Água Pura<br />
+              <span class="text-gradient">Sem Esforço.</span>
+            </h1>
+
+            <p class="hero__subheading">
+              Galões de 20L de água purificada entregues em sua porta —
+              pontualmente, sem filas, sem peso.
+            </p>
+
+            <div class="hero__ctas">
+              <a href="#planos" class="btn btn--white btn--lg">
+                <svg class="btn__icon btn__icon--arrow" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                Ver Planos
+              </a>
+              <a href="https://wa.me/258840000000" target="_blank" rel="noopener noreferrer" class="btn btn--ghost-light btn--lg">
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Falar no WhatsApp
+              </a>
+            </div>
+
+            <dl class="hero__stats">
+              <div>
+                <dt class="hero__stat-label">Clientes Activos</dt>
+                <dd class="hero__stat-value">5.000<em>+</em></dd>
+              </div>
+              <div>
+                <dt class="hero__stat-label">Satisfação</dt>
+                <dd class="hero__stat-value">98<em>%</em></dd>
+              </div>
+              <div>
+                <dt class="hero__stat-label">Prazo Entrega</dt>
+                <dd class="hero__stat-value">24<em>h</em></dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Visual -->
+          <div class="hero__visual" aria-hidden="true">
+            <div class="hero__bottle">
+              <svg width="300" height="400" viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Galão de água AquaPura">
+                <defs>
+                  <linearGradient id="bodyGrad" x1="75" y1="70" x2="225" y2="350" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#3b82f6"/>
+                    <stop offset="100%" stop-color="#1e3a8a"/>
+                  </linearGradient>
+                  <linearGradient id="waterGrad" x1="80" y1="190" x2="220" y2="345" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#38bdf8"/>
+                    <stop offset="100%" stop-color="#0369a1"/>
+                  </linearGradient>
+                  <linearGradient id="capGrad" x1="112" y1="40" x2="188" y2="78" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#60a5fa"/>
+                    <stop offset="100%" stop-color="#1d4ed8"/>
+                  </linearGradient>
+                  <filter id="bodyBlur">
+                    <feGaussianBlur stdDeviation="2" result="blur"/>
+                    <feComposite in="SourceGraphic" in2="blur"/>
+                  </filter>
+                </defs>
+                <!-- Shadow -->
+                <ellipse cx="150" cy="385" rx="72" ry="12" fill="rgba(0,0,0,0.18)"/>
+                <!-- Body -->
+                <rect x="75" y="72" width="150" height="276" rx="22" fill="url(#bodyGrad)"/>
+                <!-- Water fill -->
+                <rect x="80" y="194" width="140" height="149" rx="18" fill="url(#waterGrad)" opacity="0.85"/>
+                <!-- Water surface wave -->
+                <path d="M80 194 Q112 182 150 194 Q188 206 220 194 L220 204 Q188 216 150 204 Q112 192 80 204Z" fill="white" opacity="0.25"/>
+                <!-- Cap neck -->
+                <rect x="118" y="40" width="64" height="34" rx="10" fill="url(#capGrad)"/>
+                <!-- Cap top -->
+                <rect x="126" y="28" width="48" height="16" rx="8" fill="#1e40af"/>
+                <!-- Label area -->
+                <rect x="88" y="98" width="124" height="82" rx="12" fill="white" opacity="0.12"/>
+                <!-- Label text -->
+                <text x="150" y="136" font-family="Syne, sans-serif" font-size="20" font-weight="800" fill="white" text-anchor="middle" opacity="0.95">AquaPura</text>
+                <text x="150" y="156" font-family="Inter, sans-serif" font-size="10" fill="white" text-anchor="middle" opacity="0.6" letter-spacing="2">ÁGUA PURIFICADA</text>
+                <!-- Handle -->
+                <path d="M222 132 Q254 132 254 162 Q254 192 222 192" stroke="#60a5fa" stroke-width="11" fill="none" stroke-linecap="round" opacity="0.8"/>
+                <!-- Bubbles -->
+                <circle cx="120" cy="256" r="7"  fill="white" opacity="0.18"/>
+                <circle cx="148" cy="294" r="4.5" fill="white" opacity="0.14"/>
+                <circle cx="188" cy="270" r="5.5" fill="white" opacity="0.16"/>
+                <circle cx="168" cy="230" r="3.5" fill="white" opacity="0.2"/>
+                <!-- Shine -->
+                <rect x="88"  y="78"  width="7" height="110" rx="3.5" fill="white" opacity="0.12"/>
+                <rect x="100" y="78"  width="3" height="60"  rx="1.5" fill="white" opacity="0.08"/>
+              </svg>
+
+              <!-- Floating badges -->
+              <div class="hero__float-badge hero__float-badge--left">
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                100% Purificada
+              </div>
+              <div class="hero__float-badge hero__float-badge--right">
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                Entrega em 24h
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="hero__wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 72" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+          <path d="M0 72V36C360 0 720 0 1080 24 1200 32 1320 8 1440 0V72H0Z" fill="white"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES
+         ============================================================ -->
+    <section id="servicos" class="services section" aria-labelledby="servicos-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">O Que Oferecemos</span>
+          <h2 id="servicos-heading">Serviços de Entrega</h2>
+          <p>Soluções de abastecimento de água para casas, escritórios e eventos em Maputo e arredores.</p>
+        </header>
+
+        <ul class="services__grid reveal" role="list">
+
+          <li class="card service-card reveal reveal--delay-1">
+            <div class="icon-wrap icon-wrap--lg icon-wrap--brand-soft service-card__icon-wrap">
+              <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Entrega Residencial</h3>
+            <p class="service-card__body">Galões de 20L à sua porta no horário que preferir. Subscreva e nunca fique sem água em casa.</p>
+            <a href="#planos" class="service-card__link" aria-label="Ver planos de entrega residencial">
+              Ver planos
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </li>
+
+          <li class="card card--featured service-card service-card--featured reveal reveal--delay-2">
+            <div class="icon-wrap icon-wrap--lg icon-wrap--white-glass service-card__icon-wrap">
+              <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/>
+              </svg>
+            </div>
+            <span class="tag tag--featured" style="margin-bottom:var(--space-3);">Popular</span>
+            <h3 class="service-card__title">Entrega para Escritórios</h3>
+            <p class="service-card__body">Planos mensais para empresas com entregas recorrentes, suporte dedicado e faturação simplificada.</p>
+            <a href="#planos" class="service-card__link" aria-label="Ver planos para escritórios">
+              Ver planos
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </li>
+
+          <li class="card service-card reveal reveal--delay-3">
+            <div class="icon-wrap icon-wrap--lg icon-wrap--brand-soft service-card__icon-wrap">
+              <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Entrega para Eventos</h3>
+            <p class="service-card__body">Abastecimento de água para conferências, casamentos e eventos corporativos. Orçamento sob medida.</p>
+            <a href="#contacto" class="service-card__link" aria-label="Pedir orçamento para evento">
+              Pedir orçamento
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         HOW IT WORKS
+         ============================================================ -->
+    <section id="como-funciona" class="how section" aria-labelledby="how-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Processo</span>
+          <h2 id="how-heading">Como Funciona</h2>
+          <p>Em três passos simples, água pura chega até si.</p>
+        </header>
+
+        <ol class="how__grid" role="list">
+          <div class="how__connector how__connector--1" aria-hidden="true"></div>
+          <div class="how__connector how__connector--2" aria-hidden="true"></div>
+
+          <li class="how-step card reveal reveal--delay-1">
+            <div class="how-step__number" aria-hidden="true">01</div>
+            <h3 class="how-step__title">Escolha o Plano</h3>
+            <p class="how-step__body">Selecione a frequência e quantidade — entrega avulsa, semanal, quinzenal ou mensal.</p>
+          </li>
+
+          <li class="how-step card reveal reveal--delay-2">
+            <div class="how-step__number" aria-hidden="true">02</div>
+            <h3 class="how-step__title">Confirme a Morada</h3>
+            <p class="how-step__body">Indique o endereço e o horário preferido. Cobrimos toda a cidade de Maputo e arredores.</p>
+          </li>
+
+          <li class="how-step card reveal reveal--delay-3">
+            <div class="how-step__number" aria-hidden="true">03</div>
+            <h3 class="how-step__title">Receba em Casa</h3>
+            <p class="how-step__body">O nosso motorista entrega pontualmente e recolhe o galão vazio. Simples assim.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRICING
+         ============================================================ -->
+    <section id="planos" class="pricing section" aria-labelledby="pricing-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Preços</span>
+          <h2 id="pricing-heading">Planos de Entrega</h2>
+          <p>Preços transparentes, sem surpresas. Pague por entrega ou subscreva para poupar mais.</p>
+        </header>
+
+        <div class="pricing__grid">
+
+          <!-- Básico -->
+          <article class="pricing-card reveal reveal--delay-1" aria-labelledby="plan-basic">
+            <div class="pricing-card__body">
+              <p class="pricing-card__tier">Básico</p>
+              <div class="pricing-card__price">
+                <span class="pricing-card__amount">150</span>
+                <span class="pricing-card__currency">MT</span>
+              </div>
+              <p class="pricing-card__desc">por galão de 20L</p>
+              <ul class="pricing-card__features" role="list">
+                <li class="pricing-card__feature">
+                  <svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Entrega avulsa
+                </li>
+                <li class="pricing-card__feature">
+                  <svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Galão de 20L purificado
+                </li>
+                <li class="pricing-card__feature">
+                  <svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Cobertura Maputo cidade
+                </li>
+                <li class="pricing-card__feature pricing-card__feature--disabled" aria-label="não incluído">
+                  <svg class="pricing-card__check pricing-card__check--disabled" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                  Recolha de galão vazio
+                </li>
+                <li class="pricing-card__feature pricing-card__feature--disabled" aria-label="não incluído">
+                  <svg class="pricing-card__check pricing-card__check--disabled" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                  Horário prioritário
+                </li>
+              </ul>
+            </div>
+            <div class="pricing-card__footer">
+              <a href="#contacto" class="btn btn--outline" style="width:100%;justify-content:center;">Encomendar</a>
+            </div>
+          </article>
+
+          <!-- Mensal (featured) -->
+          <article class="pricing-card pricing-card--featured reveal reveal--delay-2" aria-labelledby="plan-monthly">
+            <div class="pricing-card__body">
+              <p class="pricing-card__tier">Mensal</p>
+              <div class="pricing-card__price">
+                <span class="pricing-card__amount">1.200</span>
+                <span class="pricing-card__currency">MT</span>
+              </div>
+              <p class="pricing-card__desc">8 galões/mês &middot; <s>1.600 MT</s></p>
+              <ul class="pricing-card__features" role="list">
+                <li class="pricing-card__feature"><svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>8 entregas mensais</li>
+                <li class="pricing-card__feature"><svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Galão 20L purificado</li>
+                <li class="pricing-card__feature"><svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Cobertura Maputo cidade</li>
+                <li class="pricing-card__feature"><svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Recolha de galão vazio</li>
+                <li class="pricing-card__feature"><svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Horário prioritário</li>
+              </ul>
+            </div>
+            <div class="pricing-card__footer">
+              <a href="#contacto" class="btn btn--white" style="width:100%;justify-content:center;">Subscrever Agora</a>
+            </div>
+          </article>
+
+          <!-- Empresarial -->
+          <article class="pricing-card reveal reveal--delay-3" aria-labelledby="plan-enterprise">
+            <div class="pricing-card__body">
+              <p class="pricing-card__tier">Empresarial</p>
+              <div class="pricing-card__price">
+                <span class="pricing-card__amount" style="font-size:var(--text-4xl);">Custom</span>
+              </div>
+              <p class="pricing-card__desc">orçamento personalizado</p>
+              <ul class="pricing-card__features" role="list">
+                <li class="pricing-card__feature"><svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Entregas ilimitadas</li>
+                <li class="pricing-card__feature"><svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Múltiplos endereços</li>
+                <li class="pricing-card__feature"><svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Faturação mensal</li>
+                <li class="pricing-card__feature"><svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Gestor de conta dedicado</li>
+                <li class="pricing-card__feature"><svg class="pricing-card__check" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>SLA garantido</li>
+              </ul>
+            </div>
+            <div class="pricing-card__footer">
+              <a href="#contacto" class="btn btn--outline" style="width:100%;justify-content:center;">Pedir Orçamento</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         QUALITY
+         ============================================================ -->
+    <section class="quality section" aria-labelledby="quality-heading">
+      <div class="container quality__grid">
+
+        <div class="reveal">
+          <span class="eyebrow eyebrow--light">A Nossa Água</span>
+          <h2 id="quality-heading" class="quality__heading">
+            Pureza que Pode<br/>Ver e Sentir
+          </h2>
+          <p class="quality__body">
+            Cada galão passa por 7 etapas de purificação — osmose inversa, tratamento UV e mineralização natural. Cada lote é testado antes de sair da fábrica.
+          </p>
+
+          <dl class="quality__stats">
+            <div>
+              <dt class="quality__stat-label">Etapas de purificação</dt>
+              <dd class="quality__stat-value">7</dd>
+            </div>
+            <div>
+              <dt class="quality__stat-label">Contaminantes</dt>
+              <dd class="quality__stat-value">0</dd>
+            </div>
+            <div>
+              <dt class="quality__stat-label">pH equilibrado</dt>
+              <dd class="quality__stat-value">7.4</dd>
+            </div>
+            <div>
+              <dt class="quality__stat-label">Certificação</dt>
+              <dd class="quality__stat-value">ISO</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="quality__cards reveal reveal--delay-1">
+          <article class="card card--glass quality-card">
+            <div class="quality-card__icon" aria-hidden="true">
+              <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="quality-card__title">Certificado</h3>
+            <p class="quality-card__body">Certificação internacional de qualidade alimentar</p>
+          </article>
+
+          <article class="card card--glass quality-card">
+            <div class="quality-card__icon" aria-hidden="true">
+              <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85"/></svg>
+            </div>
+            <h3 class="quality-card__title">Eco-Responsável</h3>
+            <p class="quality-card__body">Galões reutilizáveis que reduzem o plástico descartável</p>
+          </article>
+
+          <article class="card card--glass quality-card">
+            <div class="quality-card__icon" aria-hidden="true">
+              <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            </div>
+            <h3 class="quality-card__title">Selado</h3>
+            <p class="quality-card__body">Cada galão lacrado na fábrica antes da entrega</p>
+          </article>
+
+          <article class="card card--glass quality-card">
+            <div class="quality-card__icon" aria-hidden="true">
+              <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="quality-card__title">Testado</h3>
+            <p class="quality-card__body">Testes laboratoriais em cada lote produzido</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT + TESTIMONIALS
+         ============================================================ -->
+    <section id="sobre" class="about section" aria-labelledby="about-heading">
+      <div class="container about__grid">
+
+        <div class="reveal">
+          <span class="eyebrow">Sobre Nós</span>
+          <h2 id="about-heading" class="about__heading">
+            Desde 2015 a<br/>Hidratar Maputo
+          </h2>
+          <p class="about__body">
+            A AquaPura nasceu com uma missão: tornar o acesso a água pura e segura uma realidade para todas as famílias e empresas de Maputo. Com uma frota de mais de 20 viaturas e uma equipa dedicada, garantimos entrega fresca, no prazo certo.
+          </p>
+
+          <dl class="about__milestones">
+            <div>
+              <dt class="about__milestone-label">Anos de Experiência</dt>
+              <dd class="about__milestone-value">10+</dd>
+            </div>
+            <div>
+              <dt class="about__milestone-label">Viaturas de Entrega</dt>
+              <dd class="about__milestone-value">20+</dd>
+            </div>
+            <div>
+              <dt class="about__milestone-label">Bairros Cobertos</dt>
+              <dd class="about__milestone-value">15</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="testimonials reveal reveal--delay-1" aria-label="Avaliações de clientes">
+
+          <article class="card testimonial">
+            <div class="stars" aria-label="5 de 5 estrelas" role="img">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <blockquote class="testimonial__body">
+              "Subscrevi o plano mensal há 2 anos. Nunca tive um problema — entrega sempre pontual, galão sempre frio. Recomendo a qualquer família."
+            </blockquote>
+            <footer class="testimonial__author">
+              <div class="avatar avatar--sm" aria-hidden="true">MC</div>
+              <div>
+                <p class="testimonial__name">Maria Cossa</p>
+                <p class="testimonial__role">Maputo, Sommerschield</p>
+              </div>
+            </footer>
+          </article>
+
+          <article class="card testimonial">
+            <div class="stars" aria-label="5 de 5 estrelas" role="img">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <blockquote class="testimonial__body">
+              "Usamos a AquaPura para o nosso escritório de 30 pessoas. O serviço empresarial é impecável e o gestor de conta resolve tudo rapidamente."
+            </blockquote>
+            <footer class="testimonial__author">
+              <div class="avatar avatar--sm" aria-hidden="true">JM</div>
+              <div>
+                <p class="testimonial__name">João Machava</p>
+                <p class="testimonial__role">Director de Operações, TechMoz</p>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+         ============================================================ -->
+    <section id="contacto" class="contact section" aria-labelledby="contact-heading">
+      <div class="container contact__grid">
+
+        <!-- Info -->
+        <div class="reveal">
+          <span class="eyebrow">Contacto</span>
+          <h2 id="contact-heading" class="contact__heading">
+            Pronto para<br/>Encomendar?
+          </h2>
+          <p class="contact__body">
+            Fale connosco pelo WhatsApp, telefone ou preencha o formulário. Respondemos em menos de 2 horas.
+          </p>
+
+          <ul class="contact__info-list" role="list">
+            <li class="contact__info-item">
+              <div class="icon-wrap icon-wrap--md icon-wrap--brand-soft" aria-hidden="true">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.17 1.21 2 2 0 012.18 0h3a2 2 0 012 1.72 19.79 19.79 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45 19.79 19.79 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <p class="contact__info-label">Telefone / WhatsApp</p>
+                <a href="tel:+25884XXXXXXX" class="contact__info-value">+258 84 000 0000</a>
+              </div>
+            </li>
+            <li class="contact__info-item">
+              <div class="icon-wrap icon-wrap--md icon-wrap--brand-soft" aria-hidden="true">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <p class="contact__info-label">Email</p>
+                <a href="mailto:info@aquapura.co.mz" class="contact__info-value">info@aquapura.co.mz</a>
+              </div>
+            </li>
+            <li class="contact__info-item">
+              <div class="icon-wrap icon-wrap--md icon-wrap--brand-soft" aria-hidden="true">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <p class="contact__info-label">Localização</p>
+                <span class="contact__info-value">Av. Julius Nyerere, Maputo</span>
+              </div>
+            </li>
+            <li class="contact__info-item">
+              <div class="icon-wrap icon-wrap--md icon-wrap--brand-soft" aria-hidden="true">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div>
+                <p class="contact__info-label">Horário</p>
+                <span class="contact__info-value">Seg–Sáb: 07h–18h</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Form -->
+        <div class="contact__form-panel reveal reveal--delay-1">
+          <h3 class="contact__form-title">Fazer Encomenda</h3>
+
+          <form id="order-form" novalidate aria-label="Formulário de encomenda">
+            <div class="contact__form-grid">
+              <div class="form-field">
+                <label class="form-label" for="f-nome">Nome completo <span aria-hidden="true">*</span></label>
+                <input
+                  class="form-input"
+                  id="f-nome"
+                  name="nome"
+                  type="text"
+                  placeholder="João Silva"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                />
+                <span class="form-error" id="f-nome-err" role="alert" aria-live="polite" hidden></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="f-telefone">Telefone <span aria-hidden="true">*</span></label>
+                <input
+                  class="form-input"
+                  id="f-telefone"
+                  name="telefone"
+                  type="tel"
+                  placeholder="+258 84 000 0000"
+                  autocomplete="tel"
+                  required
+                  aria-required="true"
+                />
+                <span class="form-error" id="f-telefone-err" role="alert" aria-live="polite" hidden></span>
+              </div>
+
+              <div class="form-field contact__form-full">
+                <label class="form-label" for="f-email">Email</label>
+                <input
+                  class="form-input"
+                  id="f-email"
+                  name="email"
+                  type="email"
+                  placeholder="joao@email.com"
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="form-field contact__form-full">
+                <label class="form-label" for="f-endereco">Endereço de entrega <span aria-hidden="true">*</span></label>
+                <input
+                  class="form-input"
+                  id="f-endereco"
+                  name="endereco"
+                  type="text"
+                  placeholder="Bairro, rua ou referência..."
+                  required
+                  aria-required="true"
+                />
+                <span class="form-error" id="f-endereco-err" role="alert" aria-live="polite" hidden></span>
+              </div>
+
+              <div class="form-field contact__form-full">
+                <label class="form-label" for="f-plano">Plano de interesse <span aria-hidden="true">*</span></label>
+                <select class="form-input" id="f-plano" name="plano" required aria-required="true">
+                  <option value="">Selecionar plano...</option>
+                  <option value="basico">Básico — Entrega Avulsa (150 MT)</option>
+                  <option value="mensal">Mensal — 8 Galões (1.200 MT)</option>
+                  <option value="empresarial">Empresarial — Orçamento Personalizado</option>
+                </select>
+                <span class="form-error" id="f-plano-err" role="alert" aria-live="polite" hidden></span>
+              </div>
+
+              <div class="form-field contact__form-full">
+                <label class="form-label" for="f-mensagem">Notas adicionais</label>
+                <textarea
+                  class="form-input"
+                  id="f-mensagem"
+                  name="mensagem"
+                  rows="3"
+                  placeholder="Quantidade de galões, horário preferido..."
+                  style="resize:vertical"
+                ></textarea>
+              </div>
+            </div>
+
+            <div style="margin-top:var(--space-6);">
+              <button type="submit" class="btn btn--primary btn--lg" id="submit-btn" style="width:100%;justify-content:center;">
+                <svg class="btn__icon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                Enviar Encomenda
+              </button>
+            </div>
+
+            <div class="alert alert--success alert--hidden" id="form-success" role="status" aria-live="polite">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Encomenda enviada com sucesso! Entraremos em contacto em breve.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="#" class="nav__logo" aria-label="AquaPura – Início">
+            <div class="nav__logo-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2C12 2 5 9.5 5 14a7 7 0 0014 0C19 9.5 12 2 12 2z" fill="white" opacity="0.95"/>
+                <path d="M9 15.5C9 17.4 10.3 19 12 19" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="nav__logo-text" style="color:#fff;">Aqua<span style="color:var(--color-brand-400);">Pura</span></span>
+          </a>
+          <p>Água pura entregue na sua porta. Servindo Maputo desde 2015 com qualidade e pontualidade.</p>
+          <div class="footer__socials" aria-label="Redes sociais">
+            <a href="#" class="footer__social" aria-label="Facebook">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" class="footer__social" aria-label="Instagram">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <nav aria-label="Links da empresa">
+          <p class="footer__col-title">Empresa</p>
+          <ul class="footer__links" role="list">
+            <li><a href="#sobre"        class="footer__link">Sobre Nós</a></li>
+            <li><a href="#servicos"     class="footer__link">Serviços</a></li>
+            <li><a href="#planos"       class="footer__link">Planos e Preços</a></li>
+            <li><a href="#como-funciona" class="footer__link">Como Funciona</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact info -->
+        <div>
+          <p class="footer__col-title">Contacto</p>
+          <ul class="footer__links" role="list" style="gap:var(--space-4)">
+            <li class="footer__contact-item">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.17 1.21 2 2 0 012.18 0h3a2 2 0 012 1.72 19.79 19.79 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45 19.79 19.79 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              <a href="tel:+25884XXXXXXX" class="footer__link">+258 84 000 0000</a>
+            </li>
+            <li class="footer__contact-item">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:info@aquapura.co.mz" class="footer__link">info@aquapura.co.mz</a>
+            </li>
+            <li class="footer__contact-item">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span class="footer__link">Maputo, Moçambique</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 AquaPura. Todos os direitos reservados.</p>
+        <p class="footer__credit">
+          Desenvolvido por <a href="https://www.sabo-alberto.vercel.app" target="_blank" rel="noopener noreferrer">INVICTUS</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a
+    href="https://wa.me/258840000000"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="fab"
+    aria-label="Contactar via WhatsApp"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="js/nav.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>
